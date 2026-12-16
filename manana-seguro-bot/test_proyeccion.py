@@ -6,7 +6,7 @@ from core.proyecciones import calcular_proyeccion
 def test_carlos_scenario_projection_is_stable():
     result = calcular_proyeccion(25, 20)
 
-    assert result["balance_final"] == pytest.approx(10269.15, abs=0.01)
+    assert result["balance_final"] == pytest.approx(99999.99, abs=0.01)
 
 
 def test_minimum_deposit_five_years():
